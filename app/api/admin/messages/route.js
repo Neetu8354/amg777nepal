@@ -37,7 +37,7 @@ export async function GET(req) {
     user: {
       id: user.id, mobile: user.mobile, username: user.username,
       display_name: user.display_name, blocked: !!user.blocked,
-      online, last_seen: user.last_seen,
+      cc: user.cc, online, last_seen: user.last_seen,
     },
   });
 }

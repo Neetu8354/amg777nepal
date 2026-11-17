@@ -36,6 +36,7 @@ export async function GET() {
         mobile: u.mobile,
         username: u.username,
         display_name: u.display_name,
+        cc: u.cc,
         blocked: !!u.blocked,
         online: online.has(u.id),
         last_seen: u.last_seen,
